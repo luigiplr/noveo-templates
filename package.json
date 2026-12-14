@@ -1,0 +1,22 @@
+{
+  "name": "noveo-templates-collection",
+  "version": "0.2.0",
+  "private": true,
+  "description": "A monorepo of independently published Noveo templates.",
+  "license": "MIT",
+  "homepage": "https://github.com/luigiplr/noveo-templates",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luigiplr/noveo-templates.git"
+  },
+  "keywords": ["templates", "nextjs", "tailwindcss", "landing-page"],
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@12.16.1",
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "build": "node scripts/build-previews.mjs"
+  }
+}

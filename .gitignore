@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+preview-dist/
+dist/
+.DS_Store
+*.log
+pnpm-lock.yaml
+package-lock.json
+.env*
+!.env.example
+.playwright/
