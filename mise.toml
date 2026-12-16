@@ -1,0 +1,20 @@
+# Exact tools and common commands. Start with `mise trust && mise run setup`.
+[tools]
+node = "24.22.2"
+pnpm = "12.16.1"
+
+[tasks.setup]
+description = "Install the locked workspace dependencies"
+run = "pnpm install --frozen-lockfile"
+
+[tasks.test]
+description = "Validate every template package and manifest"
+run = "pnpm test"
+
+[tasks.check]
+description = "Run all non-deployment checks"
+depends = ["test"]
+
+[tasks.build]
+description = "Build every template preview"
+run = "node scripts/build-previews.mjs"
